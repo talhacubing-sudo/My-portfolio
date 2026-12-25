@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Government College Gujranwala</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        header {
+            background: #0b3d91;
+            color: white;
+            padding: 15px 30px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+
+        header h1 {
+            font-size: 24px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 20px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: #ffcc00;
+        }
+
+        .hero {
+            background: linear-gradient(rgba(10, 10, 10, 0.5), rgba(99, 95, 95, 0.5)), url('https://images.unsplash.com/photo-1523050854058-8df90110c9f1');
+            background-size: cover;
+            background-position: center;
+            color: white;
+            text-align: center;
+            padding: 100px 20px;
+        }
+
+        .hero h2 {
+            font-size: 40px;
+            margin-bottom: 10px;
+        }
+
+        .hero p {
+            font-size: 18px;
+            margin-bottom: 20px;
+        }
+
+        .btn {
+            background: #f5bc00;
+            color: black;
+            padding: 12px 25px;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: bold;
+            display: inline-block;
+        }
+
+        section {
+            padding: 50px 30px;
+            text-align: center;
+        }
+
+        section h2 {
+            color: #07275e;
+            margin-bottom: 20px;
+            font-size: 30px;
+        }
+
+        .courses {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+
+        .card {
+            background: #abbcdf;
+            padding: 25px;
+            width: 280px;
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+        }
+
+        .card h3 {
+            margin-bottom: 10px;
+            color: #0b3d91;
+        }
+
+        .about {
+            background: #d6e3ff;
+        }
+
+        form {
+            max-width: 400px;
+            margin: auto;
+            text-align: left;
+        }
+
+        form input,
+        form textarea {
+            width: 100%;
+            padding: 10px;
+            margin: 10px 0;
+            border: 1px solid #eee3e3;
+            border-radius: 5px;
+        }
+
+        form button {
+            background: #0b3d91;
+            color: white;
+            border: none;
+            padding: 12px;
+            width: 100%;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 16px;
+        }
+
+        footer {
+            background: #0b3d91;
+            color: white;
+            text-align: center;
+            padding: 15px;
+        }
+
+        /* Mobile ke liye */
+        @media (max-width: 600px) {
+            header {
+                flex-direction: column;
+                text-align: center;
+                padding: 15px;
+            }
+
+            header h1 {
+                font-size: 20px;
+            }
+
+            nav a {
+                margin: 0 8px;
+                font-size: 14px;
+            }
+
+            .hero {
+                padding: 60px 15px;
+            }
+
+            .hero h2 {
+                font-size: 28px;
+            }
+
+            .hero p {
+                font-size: 16px;
+            }
+
+            section {
+                padding: 35px 15px;
+            }
+
+            section h2 {
+                font-size: 24px;
+            }
+
+            .card {
+                width: 100%;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <h1>Govt. College Gujranwala</h1>
+        <nav>
+            <a href="#">Home</a>
+            <a href="#courses">Courses</a>
+            <a href="#about">About</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <div class="hero">
+        <h2>Welcome to Govt. College Gujranwala</h2>
+        <p>Learn Today, Lead Tomorrow - Admissions Open 2026</p>
+        <a href="#contact" class="btn">Apply Now</a>
+    </div>
+
+    <section id="courses">
+        <h2>Our Courses</h2>
+        <div class="courses">
+            <div class="card">
+                <h3>FSc Pre-Medical</h3>
+                <p>Biology, Chemistry, Physics with expert teachers and labs.</p>
+            </div>
+            <div class="card">
+                <h3>FSc Pre-Engineering</h3>
+                <p>Maths, Physics, Chemistry with practical learning.</p>
+            </div>
+            <div class="card">
+                <h3>ICS Computer Science</h3>
+                <p>Computer, Maths, Physics - Learn HTML, CSS & Programming.</p>
+            </div>
+            <div class="card">
+                <h3>FA / I.Com</h3>
+                <p>Arts and Commerce with best faculty and notes.</p>
+            </div>
+            <div class="card">
+                <h3>BS IT</h3>
+                <p>Programming, Database, Web Development and Computer Networks with expert faculty.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="about" id="about">
+        <h2>About Our College</h2>
+        <p>Our college is one of the best colleges in Gujranwala. We provide quality education, modern computer labs,
+            library, and experienced teachers. Our mission is to make students successful in life.</p>
+    </section>
+
+    <section id="contact">
+        <h2>Contact Us / Admission Form</h2>
+        <form>
+            <label>Your Name</label>
+            <input type="text" placeholder="Enter your name" required>
+            <label>Your Email</label>
+            <input type="email" placeholder="Enter your email" required>
+            <label>Select Course</label>
+            <input type="text" placeholder="e.g. ICS, FSc">
+            <label>Message</label>
+            <textarea rows="4" placeholder="Write your message"></textarea>
+            <button type="submit">Submit</button>
+        </form>
+    </section>
+
+    <footer>
+        <p>© 2026 Govt. College Gujranwala | Made by Talha</p>
+    </footer>
+</body>
+
+</html>

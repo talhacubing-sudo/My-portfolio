@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Urban Bites - Best Food in Gujranwala</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif
+        }
+
+        header {
+            background: #a51000;
+            color: white;
+            padding: 15px 30px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 10px
+        }
+
+        header a {
+            color: white;
+            text-decoration: none;
+            margin-left: 20px;
+            font-weight: bold
+        }
+
+        .hero {
+            background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url('https://images.unsplash.com/photo-1517248135467-4c7edcad34c4');
+            background-size: cover;
+            background-position: center;
+            color: white;
+            text-align: center;
+            padding: 100px 20px
+        }
+
+        .hero h1 {
+            font-size: 42px;
+            margin-bottom: 10px
+        }
+
+        .hero p {
+            font-size: 18px;
+            margin-bottom: 20px
+        }
+
+        .btn {
+            background: #f1c40f;
+            color: black;
+            padding: 12px 25px;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: bold;
+            display: inline-block;
+            margin: 5px
+        }
+
+        section {
+            padding: 50px 30px;
+            text-align: center
+        }
+
+        h2 {
+            color: #d42d0f;
+            margin-bottom: 25px;
+            font-size: 30px
+        }
+
+        .menu {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap
+        }
+
+        .card {
+            background: #fff;
+            width: 280px;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 0 12px rgba(0, 0, 0, 0.15);
+            text-align: left
+        }
+
+        .card img {
+            width: 100%;
+            height: 180px;
+            object-fit: cover
+        }
+
+        .card div {
+            padding: 15px
+        }
+
+        .card h3 {
+            margin-bottom: 5px
+        }
+
+        .price {
+            color: #c0392b;
+            font-weight: bold;
+            font-size: 18px;
+            margin: 8px 0
+        }
+
+        .order {
+            background: #25D366;
+            color: white;
+            padding: 10px 15px;
+            text-decoration: none;
+            border-radius: 5px;
+            display: inline-block;
+            font-weight: bold
+        }
+
+        .about {
+            background: #fdf2e9
+        }
+
+        .info {
+            background: #2c3e50;
+            color: white
+        }
+
+        footer {
+            background: #111;
+            color: white;
+            text-align: center;
+            padding: 15px
+        }
+
+        /* Mobile ke liye */
+        @media (max-width: 600px) {
+            header {
+                flex-direction: column;
+                text-align: center;
+                padding: 15px
+            }
+
+            header a {
+                margin: 0 10px;
+                font-size: 14px
+            }
+
+            .hero {
+                padding: 60px 15px
+            }
+
+            .hero h1 {
+                font-size: 30px
+            }
+
+            .hero p {
+                font-size: 16px
+            }
+
+            .btn {
+                display: block;
+                max-width: 280px;
+                margin: 10px auto
+            }
+
+            section {
+                padding: 35px 15px
+            }
+
+            h2 {
+                font-size: 24px
+            }
+
+            .card {
+                width: 100%
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h2 style="color:white;margin:0">URBAN BITES</h2>
+        <nav>
+            <a href="#menu">Menu</a>
+            <a href="#about">About</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <div class="hero">
+        <h1>Gujranwala ka Sab se Mazedar Khana</h1>
+        <p>Biryani, Karahi, BBQ & Fast Food - Home Delivery Available</p>
+        <a class="btn" href="#menu">View Menu</a>
+        <a class="btn" href="https://wa.me/923463600389" style="background:#25D366;color:white">Order on WhatsApp</a>
+    </div>
+
+    <section id="menu">
+        <h2>Our Menu</h2>
+        <div class="menu">
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1563379091339-03b21ab4a4f8" alt="Biryani">
+                <div>
+                    <h3>Chicken Biryani</h3>
+                    <p>Special stylish biryani with raita.</p>
+                    <p class="price">Rs. 350</p><a class="order"
+                        href="https://wa.me/923463600389?text=I%20want%20Chicken%20Biryani">Order Now</a>
+                </div>
+            </div>
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1599487488170-d11ec9c172f0" alt="Karahi">
+                <div>
+                    <h3>Chicken Karahi</h3>
+                    <p>Desi ghee wali special karahi, naan ke sath.</p>
+                    <p class="price">Rs. 1200</p><a class="order"
+                        href="https://wa.me/923463600389?text=I%20want%20Chicken%20Karahi">Order Now</a>
+                </div>
+            </div>
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd" alt="Burger">
+                <div>
+                    <h3>Zinger Burger</h3>
+                    <p>Crispy zinger with cheese and special sauce.</p>
+                    <p class="price">Rs. 550</p><a class="order"
+                        href="https://wa.me/923463600389?text=I%20want%20Zinger%20Burger">Order Now</a>
+                </div>
+            </div>
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1628840042765-356cda07504e" alt="Pizza">
+                <div>
+                    <h3>Chicken Tikka Pizza</h3>
+                    <p>13 inch large pizza, extra cheese.</p>
+                    <p class="price">Rs. 1500</p><a class="order"
+                        href="https://wa.me/923463600389?text=I%20want%20Pizza">Order Now</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="about" id="about">
+        <h2>About Us</h2>
+        <p>Hum 1 saal se Gujranwala me best quality khana serve kar rahe hain. Fresh masale, saaf suthra kitchen aur
+            fast delivery hamari pehchan hai.</p>
+        <p style="margin-top:10px"><b>Timing:</b> 12 PM - 2 AM | <b>Location:</b> Satellite Town, Gujranwala</p>
+    </section>
+
+    <section class="info" id="contact">
+        <h2 style="color:white">Contact / Order</h2>
+        <p>WhatsApp: 03463600389</p>
+        <p>Address: Satellite Town, Gujranwala, Pakistan</p>
+    </section>
+
+    <footer>© 2026 Urban Bites | Made by Talha</footer>
+
+</body>
+
+</html>
